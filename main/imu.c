@@ -45,7 +45,7 @@ esp_err_t imu_init(void){
         ESP_RETURN_ON_ERROR(spi_bus_add_device(SPI2_HOST,&dev,&bmi[i]),"IMU","SPI device");
         uint8_t id=0;
         (void)bmi_read(i,0x00,&id,1); // Switch BMI160 into SPI mode
-        vTaskDelay(pdMS_TO_TICKS(10));
+        vTaskDelay(pdMS_TO_TICKS(2));
         ESP_RETURN_ON_ERROR(bmi_read(i,0x00,&id,1),"IMU","BMI ID read");
         printf("BMI160 %d CHIP_ID=0x%02X\n",i+1,id);
         if(id!=0xD1)return ESP_ERR_NOT_FOUND;
@@ -74,7 +74,19 @@ esp_err_t imu_init(void){
     uint8_t id=0;
     ESP_RETURN_ON_ERROR(mpu_read(0x75,&id,1),"IMU","MPU ID read");
     printf("MPU6050 WHO_AM_I=0x%02X\n",id);
-    if(id!=0x68)return ESP_ERR_NOT_FOUND;
+    printf("MPU WHO_AM_I=0x%02X\n", id);
+
+    if (id == 0x68) {
+        printf("Detected MPU6050\n");
+    }
+    else if (id == 0x72) {
+        printf("Detected MPU6500-compatible device\n");
+    }
+    else {
+        printf("Unsupported MPU chip ID: 0x%02X\n", id);
+        return ESP_ERR_NOT_FOUND;
+    }
+
     ESP_RETURN_ON_ERROR(mpu_write(0x6B,0x00),"IMU","MPU wake");
     vTaskDelay(pdMS_TO_TICKS(100));
     ESP_RETURN_ON_ERROR(mpu_write(0x1C,0x00),"IMU","MPU accel 2g");

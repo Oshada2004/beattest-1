@@ -363,7 +363,7 @@ Mbed TLS_IS_TOP_LEVEL:STATIC=OFF
 Mbed TLS_SOURCE_DIR:STATIC=/home/oshada/.espressif/v6.1.1/esp-idf/components/mbedtls/mbedtls
 
 //No help, variable specified on the command line.
-PYTHON:UNINITIALIZED=/home/oshada/.espressif/tools/python/v6.1.1/venv/bin/python
+PYTHON:UNINITIALIZED=/home/oshada/.espressif/python_env/idf6.1_py3.14_env/bin/python
 
 //No help, variable specified on the command line.
 PYTHON_DEPS_CHECKED:UNINITIALIZED=1
@@ -450,15 +450,6 @@ pqcp_LIB_DEPENDS:STATIC=general;__idf_cxx;general;__idf_esp_libc;general;__idf_f
 
 //Dependencies for the target
 tfpsacrypto_LIB_DEPENDS:STATIC=general;__idf_cxx;general;__idf_esp_libc;general;__idf_freertos;general;__idf_esp_hw_support;general;__idf_heap;general;__idf_log;general;__idf_soc;general;__idf_hal;general;__idf_esp_rom;general;__idf_esp_common;general;__idf_esp_system;general;__idf_esp_stdio;general;__idf_riscv;general;__idf_nvs_flash;general;idf::esp_security;general;idf::esp_driver_dma;general;idf::esp_hw_support;general;idf::esp_mm;general;idf::efuse;general;idf::efuse;
-
-//Value Computed by CMake
-three_imu_sender_BINARY_DIR:STATIC=/home/oshada/projects/beattest/build
-
-//Value Computed by CMake
-three_imu_sender_IS_TOP_LEVEL:STATIC=ON
-
-//Value Computed by CMake
-three_imu_sender_SOURCE_DIR:STATIC=/home/oshada/projects/beattest
 
 //Dependencies for the target
 utilities_LIB_DEPENDS:STATIC=general;__idf_cxx;general;__idf_esp_libc;general;__idf_freertos;general;__idf_esp_hw_support;general;__idf_heap;general;__idf_log;general;__idf_soc;general;__idf_hal;general;__idf_esp_rom;general;__idf_esp_common;general;__idf_esp_system;general;__idf_esp_stdio;general;__idf_riscv;general;idf::esp_security;
@@ -665,7 +656,7 @@ C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS:INTERNAL=1
 //Details about finding Git
 FIND_PACKAGE_MESSAGE_DETAILS_Git:INTERNAL=[/usr/bin/git][v2.53.0()]
 //Details about finding Python3
-FIND_PACKAGE_MESSAGE_DETAILS_Python3:INTERNAL=[/home/oshada/.espressif/tools/python/v6.1.1/venv/bin/python][found components: Interpreter ][v3.14.4()]
+FIND_PACKAGE_MESSAGE_DETAILS_Python3:INTERNAL=[/home/oshada/.espressif/python_env/idf6.1_py3.14_env/bin/python][found components: Interpreter ][v3.14.4()]
 //ADVANCED property for variable: GIT_EXECUTABLE
 GIT_EXECUTABLE-ADVANCED:INTERNAL=1
 //CMAKE_INSTALL_PREFIX during last run
@@ -674,10 +665,10 @@ _GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=/usr/local
 _Python3_Compiler_REASON_FAILURE:INTERNAL=
 //Development reason failure
 _Python3_Development_REASON_FAILURE:INTERNAL=
-_Python3_EXECUTABLE:INTERNAL=/home/oshada/.espressif/tools/python/v6.1.1/venv/bin/python
+_Python3_EXECUTABLE:INTERNAL=/home/oshada/.espressif/python_env/idf6.1_py3.14_env/bin/python
 //Python3 Properties
-_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;14;4;32;64;;;abi3;/usr/lib/python3.14;/home/oshada/.espressif/tools/python/v6.1.1/venv/lib/python3.14;/home/oshada/.espressif/tools/python/v6.1.1/venv/lib/python3.14/site-packages;/home/oshada/.espressif/tools/python/v6.1.1/venv/lib/python3.14/site-packages
-_Python3_INTERPRETER_SIGNATURE:INTERNAL=b112b0b4e3a9fd2bdb5d76f6fb2b4fec
+_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;14;4;32;64;;;abi3;/usr/lib/python3.14;/home/oshada/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14;/home/oshada/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages;/home/oshada/.espressif/python_env/idf6.1_py3.14_env/lib/python3.14/site-packages
+_Python3_INTERPRETER_SIGNATURE:INTERNAL=205296bc3b621e91c49290b4b8a33608
 //NumPy reason failure
 _Python3_NumPy_REASON_FAILURE:INTERNAL=
 
